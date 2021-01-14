@@ -4,10 +4,5 @@ Bienvenido a la Wiki del SISTEMATEC20 estas páginas se elaboro principalmente p
 
 ## Integrantes del equipo
 
-# Nombre         Roles 
-
-Josué          líder del proyecto y Programador
-Omar            Analista 
-Claudia         Diseñadora
-Esperanza       Tester
+![imagen 3](https://user-images.githubusercontent.com/61942126/104657192-29185900-5686-11eb-978c-de1fcdee5289.png)
 
