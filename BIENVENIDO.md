@@ -1,0 +1,2 @@
+SistemaTec20 te presenta su Bienvenida a su Wiki
+Bienvenido a la Wiki del SISTEMATEC20 estas páginas se elaboro principalmente para conocer sobre la documentación bueno en general conocer sobre nuestro proyecto y sus funcionalidades.
