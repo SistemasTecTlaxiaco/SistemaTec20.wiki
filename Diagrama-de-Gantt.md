@@ -1,7 +1,6 @@
-# Diagrama  de Gantt
-### Una vez completada la lista de las tareas necesarias para llevar a cabo el proyecto, es necesario identificar los recursos que cada tarea requiere, paso previo a la planificación de recursos de proyecto.
-  
 
-##  Para la planificación de recursos de proyecto. Es importante definir el objetivo del sistema etc. Los miembros del equipo designados y los tiempos que se va llevar para su ejecución.  
 
-![imagen 7](https://user-images.githubusercontent.com/61942126/104798605-e346b800-578d-11eb-8582-d1235cf13c15.png)
+![imagen 7](https://user-images.githubusercontent.com/61942126/104798771-edb58180-578e-11eb-9c55-964dc5dbf3b4.png) 
+![imagen 8](https://user-images.githubusercontent.com/61942126/104798762-e4c4b000-578e-11eb-8512-ffbee319c0c2.png)
+ 
+
