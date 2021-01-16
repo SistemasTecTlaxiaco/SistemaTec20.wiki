@@ -1,1 +1,0 @@
-### Objetivo del Sistema
