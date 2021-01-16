@@ -1,1 +1,0 @@
-# Metodología de Desarrollo Ejecución
