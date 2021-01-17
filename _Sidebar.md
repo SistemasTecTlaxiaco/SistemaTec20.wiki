@@ -4,7 +4,7 @@ ___
 # Proyecto Final
 
 ## [Producto DRS Inicio ](https://github.com/IsraelMerlyn/SistemaTec20/wiki)
-## [Portada ](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Portada)
+## [Portada ](https://github.com/IsraelMerlyn/SistemaTec20/wiki)
 ## [Índice](https://github.com/IsraelMerlyn/SistemaTec20/wiki/indice)
 ## [Lista de Figuras](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Lista-de-Figuras)
 ## [Lista de Tablas](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Lista-de-Tablas)
