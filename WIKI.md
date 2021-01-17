@@ -3,49 +3,49 @@
   **DRS**
 * [Portada](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
 
-*[Índice](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Lista de figuras](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Lista de tablas](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Introducción](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Participantes en el proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Descripción del sistema actual](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Objetivos del sistema](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Contrato de lanzamiento del equipo de desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Catálogo de requisitos del sistema](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Requisitos de almacenamiento de información](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Requisitos funcionales](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Diagramas de casos de uso](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Definición de actores](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
-*[Casos de uso del sistema]
-*[Requisitos no funcionales]
-*[Matriz de rastreabilidad objetivos/requisitos]
-*[Contrato de inicio de lanzamiento de proyecto]
-*[Planeación]
+* [Índice](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Lista de figuras](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Lista de tablas](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Introducción](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Participantes en el proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Descripción del sistema actual](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Objetivos del sistema](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Contrato de lanzamiento del equipo de desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Catálogo de requisitos del sistema](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Requisitos de almacenamiento de información](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Requisitos funcionales](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Diagramas de casos de uso](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Definición de actores](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Casos de uso del sistema](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Requisitos no funcionales](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Matriz de rastreabilidad objetivos/requisitos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Contrato de inicio de lanzamiento de proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Planeación]
 
-*[Estructura de desglose de proyecto]
-*[Diagrama de actividades de Gantt]
-*[Plan de Calidad]
-*[Tareas del Plan de Calidad]
-*[Test Case (Test link)]
-*[Costos de desarrollo del proyecto]
-*[Rol y perfil del equipo de desarrollo]
-*[ DRA]
+* [Estructura de desglose de proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Diagrama de actividades de Gantt](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Plan de Calidad](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Tareas del Plan de Calidad](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Test Case (Test link)](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Costos de desarrollo del proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Rol y perfil del equipo de desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [ DRA]
 
-*[Vistas de Casos de Usos]
-*[Diagrama de Clases]
+* [Vistas de Casos de Usos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Diagrama de Clases](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
 
-*[Vistas de proceso]
-*[Vistas de implementación]
-*[Gestión de Repositorios Servidor de producción]
-*[Metodología de desarrollo]
-*[Metodología de desarrollo Ejecución]
+* [Vistas de proceso](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Vistas de implementación](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Gestión de Repositorios Servidor de producción](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Metodología de desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Metodología de desarrollo Ejecución](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
 
-*[Sprint 1]
-*[Sprint 2]
-*[Sprint 3]
-*[Sprint 4]
-*[Conclusión]
-*[Cierre]
+* [Sprint 1](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Sprint 2](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Sprint 3](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Sprint 4](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Conclusión](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Cierre](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
 
-*[Anexos]
-*[Acrónimos]
+* [Anexos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
+* [Acrónimos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/WIKI/_edit)
