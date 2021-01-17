@@ -9,6 +9,7 @@
 3.- para completar la creación, le damos clic en donde dice no soy un robot 
 
 ![3](https://user-images.githubusercontent.com/61942126/104838328-f5088800-587f-11eb-961b-598a112eca76.png)
+
 4.- Después ingresamos nuestro nombre para que pueda identificar la persona.
 
 ![4](https://user-images.githubusercontent.com/61942126/104838333-fc2f9600-587f-11eb-9e58-627fa8934b58.png)
