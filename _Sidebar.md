@@ -2,7 +2,7 @@
 * [home](https://github.com/IsraelMerlyn/SistemaTec20/wiki/_new?wiki%5Bname%5D=_Sidebar)
 
   **DRS**
-* [Portada](https://github.com/IsraelMerlyn/SistemaTec20/wiki/_new?wiki%5Bname%5D=_Sidebar)
+* [Portada](https://github.com/IsraelMerlyn/SistemaTec20/wiki/_new?wiki%5Bname%5D=_Sidebar/Por)
 
 * [Índice](https://github.com/IsraelMerlyn/SistemaTec20/wiki/_new?wiki%5Bname%5D=_Sidebar)
 * [Lista de figuras](https://github.com/IsraelMerlyn/SistemaTec20/wiki/_new?wiki%5Bname%5D=_Sidebar)
