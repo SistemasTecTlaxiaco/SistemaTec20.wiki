@@ -27,7 +27,7 @@ ___
 ## [Diagrama de Actividades de Gantt](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Diagrama-de-actividades-de-Gantt)
 ## [Plan de Calidad](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Plan-de-Calidad)
 ## [Tareas del Plan de Calidad ](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Tareas-del-Plan-de-Calidad)
-## [Test Case (Test Link)](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Test-Case-(Test-link))
+## [Test Case](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Test-Case)
 ## [Costos de Desarrollo del Proyecto](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Costos-de-desarrollo-del-proyecto)
 ## [Rol y Perfil del Equipo de Desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Rol-y-perfil-del-equipo-de-desarrollo)
 ## [Producto DRA](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Producto-DRA)
