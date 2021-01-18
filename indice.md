@@ -1,31 +1,49 @@
 # IDICE
-|Ilustración 1 Objetivos del Sistema	9 |
 
-|Ilustración 2 Objetivo General del Sistema	9 |
+Ilustración 1 Objetivos del Sistema
 
-Ilustración 3 OBJ-01 gestión de la información del usuario	9
-Ilustración 4 OBJ-02 Gestión de la información de los estudiantes	10
-Ilustración 5 OBJ-01 gestión de la información del usuario	11
-Ilustración 6 OBJ-01 gestión de la información del usuario	11
-Ilustración 7 ITEM del DRS.	12
-Ilustración 8 Requisitos de información	12
-Ilustración 9 RI-01 Pedir información del usuario	13
-Ilustración 10 RI-02 Requerir información de la escuela	13
-Ilustración 11 RI-02 requerir datos del curso	14
-Ilustración 12 Requisitos funcionales del sistema Parte 1	15
-Ilustración 13 Requisitos funcionales del sistema Parte 2	16
-Ilustración 14 RF-01 Alta de datos	17
-Ilustración 15. RF-02 Buscar datos del usuario	17
-Ilustración 16 RF-03 Actualizar los datos del usuario	17
-Ilustración 17 RF-04 Registro de datos de los asesores.	18
-Ilustración 18 RF-05 Registrar cursos.	18
-Ilustración 19 RF-06 Actualizar datos de los cursos.	19
-Ilustración 20 RF-07 Buscar cursos disponibles o dados de alta.	19
-Ilustración 21 RF-08 Buscar asesores disponibles.	19
-Ilustración 22 RF-09 Notificar sobre las tareas pendientes.	20
-Ilustración 23 RF-10 Actualizar archivos gestionados en el sistema.	20
-Ilustración 24 RF-11 Actualizar datos de las tareas.	21
-Ilustración 25 RF-12 Publicar proyectos del usuario.	21
+Ilustración 2 Objetivo General del Sistema
+
+Ilustración 3 OBJ-01 gestión de la información del usuario
+	
+Ilustración 4 OBJ-02 Gestión de la información de los estudiantes
+	
+Ilustración 5 OBJ-01 gestión de la información del usuario	
+
+Ilustración 6 OBJ-01 gestión de la información del usuario
+	
+Ilustración 7 ITEM del DRS.
+
+Ilustración 8 Requisitos de información	
+
+Ilustración 9 RI-01 Pedir información del usuario
+
+Ilustración 10 RI-02 Requerir información de la escuela	
+
+Ilustración 11 RI-02 requerir datos del curso	
+
+Ilustración 12 Requisitos funcionales del sistema Parte 1
+
+Ilustración 13 Requisitos funcionales del sistema Parte 2
+	
+Ilustración 14 RF-01 Alta de datos
+
+Ilustración 15. RF-02 Buscar datos del usuario
+
+Ilustración 16 RF-03 Actualizar los datos del usuario
+
+Ilustración 17 RF-04 Registro de datos de los asesores.
+	
+Ilustración 18 RF-05 Registrar cursos.
+
+Ilustración 19 RF-06 Actualizar datos de los cursos.
+	
+Ilustración 20 RF-07 Buscar cursos disponibles o dados de alta.	
+Ilustración 21 RF-08 Buscar asesores disponibles.	
+Ilustración 22 RF-09 Notificar sobre las tareas pendientes.
+Ilustración 23 RF-10 Actualizar archivos gestionados en el sistema.
+Ilustración 24 RF-11 Actualizar datos de las tareas.	
+Ilustración 25 RF-12 Publicar proyectos del usuario.
 Ilustración 26 RF-13 Buscar proyectos publicados.	21
 Ilustración 27 RF-14 Registrar calificación de las tareas.	22
 Ilustración 28 RF-15 Buscar tareas de los cursos en el sistema.	22
