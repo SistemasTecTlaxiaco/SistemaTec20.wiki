@@ -70,30 +70,30 @@ Ilustración 35 RF-22 Actualizar agenda de tareas.
 
 Ilustración 36 RF-23 Buscar calificaciones de las tareas.
 
-Ilustración 37 Casos de uso	
+Ilustración 37 Casos de uso.	
 
-Ilustración 38 definición de actores	
+Ilustración 38 definición de actores.	
 
-Ilustración 39 requisitos No Funcionales
+Ilustración 39 requisitos No Funcionales.
 
-Ilustración 40 RNF-01 Eficiencia	
+Ilustración 40 RNF-01 Eficiencia.	
 
-Ilustración 41 RNF-02 Tiempo de respuesta del sistema	
+Ilustración 41 RNF-02 Tiempo de respuesta del sistema.	
 
-Ilustración 42 RNF-03 seguridad de los datos	
+Ilustración 42 RNF-03 seguridad de los datos.	
 
-Ilustración 43 RNF-04 Robustez	
+Ilustración 43 RNF-04 Robustez.	
 
-Ilustración 44 RNF-05 conectividad	
+Ilustración 44 RNF-05 conectividad.	
 
-Ilustración 45 RNF-01 Eficiencia	
+Ilustración 45 RNF-01 Eficiencia.	
 
-Ilustración 46 RNF-07 Accesibilidad	
+Ilustración 46 RNF-07 Accesibilidad.	
 
-Ilustración 47 RNF-08 Usabilidad	
+Ilustración 47 RNF-08 Usabilidad.	
 
-Ilustración 48 RNF-09 Confiabilidad	
+Ilustración 48 RNF-09 Confiabilidad.	
 
-Ilustración 49 Diagramas de clases del sistema	
+Ilustración 49 Diagramas de clases del sistema.	
 
-Ilustración 50 diagrama secuencial del sistema	
+Ilustración 50 diagrama secuencial del sistema.	
