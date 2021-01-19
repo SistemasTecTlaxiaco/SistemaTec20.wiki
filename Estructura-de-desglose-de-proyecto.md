@@ -1,2 +1,5 @@
 
-![imagen 4](https://user-images.githubusercontent.com/61942126/104849491-978c2f80-58af-11eb-9513-ce8c88c51c09.png)
+
+# Estructura de desglose de proyecto
+
+![image](https://user-images.githubusercontent.com/62117067/104820598-81bd3280-57fb-11eb-9fa3-72b25297ad78.png)
