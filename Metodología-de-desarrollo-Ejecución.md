@@ -3,3 +3,15 @@
 Herramientas para la metodología Scrum
 
 Las herramientas que se utilizan en Scrum están definidas para maximizar la transparencia dentro del equipo; es decir, que todos tengan una misma visión de lo que está ocurriendo en el proyecto. Las herramientas principales de Scrum son: product backlog y sprint backlog.
+
+![imagen isuus](https://user-images.githubusercontent.com/61942126/105085175-02c73480-5a5d-11eb-8b2f-e55fe1620b6d.png)
+
+2. Sprint backlog
+
+Es el grupo de tareas del product backlog que el equipo de desarrollo elige en el sprint planning junto con el plan para poder desarrollarlas. Debe ser conocido por todo el equipo, para asegurarse de que el foco debe estar en este grupo de tareas.
+
+El sprint planning no cambia durante el sprint, solo se permite cambiar el plan para poder desarrollarlas.
+
+![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
+
+![image](https://user-images.githubusercontent.com/61942126/105085865-014a3c00-5a5e-11eb-85bd-4dcdab582a1b.png)
