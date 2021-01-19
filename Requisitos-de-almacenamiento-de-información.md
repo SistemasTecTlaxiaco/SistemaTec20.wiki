@@ -2,8 +2,7 @@
 
 # Requisitos de almacenamiento de información
 
-![requisitos información 1](https://user-images.githubusercontent.com/61942126/105076226-672fc700-5a50-11eb-8dc4-85682de3123c.png)
-
+![Requisitos de informacion](https://user-images.githubusercontent.com/61942126/105077055-90048c00-5a51-11eb-8154-1b51ae35eaa3.png)
 
 ![requisitos información 1](https://user-images.githubusercontent.com/61942126/105076433-ab22cc00-5a50-11eb-8fd9-c90afc1cb6e7.png)
 
