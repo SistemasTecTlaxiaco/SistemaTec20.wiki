@@ -14,4 +14,4 @@ El sprint planning no cambia durante el sprint, solo se permite cambiar el plan 
 
 ![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
 
-![image](https://user-images.githubusercontent.com/61942126/105085865-014a3c00-5a5e-11eb-85bd-4dcdab582a1b.png)
+![image](https://user-images.githubusercontent.com/61942126/105088891-07dab280-5a62-11eb-8d64-c2de9f1c0df1.png)
