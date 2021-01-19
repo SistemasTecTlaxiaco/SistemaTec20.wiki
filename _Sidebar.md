@@ -36,7 +36,7 @@ ___
 ## [Vistas  de Proceso ](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Vistas-de-proceso)
 ## [Vistas de Implementación](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Vistas-de-implementaci%C3%B3n)
 ## [Gestión de Repositorio Servidor de Producción ](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Gesti%C3%B3n-de-Repositorio-Servidor-de-Producci%C3%B3n)
-## [Metodología de Desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wikiMetodolog%C3%ADa-de-desarrollo)
+## [Metodología de Desarrollo](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Metodolog%C3%ADa-de-desarrollo-i%C3%B3n)
 ## [Metodología de Desarrollo Ejecución](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Metodolog%C3%ADa-de-desarrollo-Ejecuci%C3%B3n)
 ## [Sprint 1](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-1)
 ## [Sprint 2](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-2)
