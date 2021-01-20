@@ -19,4 +19,10 @@
 4.- Para el sprint 4 que se trata del desarrollo de proyectos comprende el diseño y desarrollar solución para cumplir una meta específica. Las tareas comunes que comprende esta fase son, Distribución de equipos de trabajo.
 
 ![cuatro](https://user-images.githubusercontent.com/61942126/104840125-14f17900-588b-11eb-9e74-64f75eec8879.png)
+
+# Historias de Usuario
+
+![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
+
+![image](https://user-images.githubusercontent.com/61942126/105088891-07dab280-5a62-11eb-8d64-c2de9f1c0df1.png)
   
