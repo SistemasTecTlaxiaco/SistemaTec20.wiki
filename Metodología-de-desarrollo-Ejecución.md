@@ -15,3 +15,8 @@ El sprint planning no cambia durante el sprint, solo se permite cambiar el plan 
 ![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
 
 ![image](https://user-images.githubusercontent.com/61942126/105088891-07dab280-5a62-11eb-8d64-c2de9f1c0df1.png)
+
+
+![WhatsApp Image 2021-01-20 at 9 24 52 AM](https://user-images.githubusercontent.com/61942126/105204070-6d35ae80-5b09-11eb-861d-2343322e394b.jpeg)
+
+### se ocupo HeidiSQL para hacer uso de la bases de datos
