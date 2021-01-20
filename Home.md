@@ -5,4 +5,5 @@ Si está buscando más información sobre el uso de nuestra Aplicación, consult
 
   # *Estudiantes    |    *Profesores
 ![unnamed](https://user-images.githubusercontent.com/61942126/104848664-b092e180-58ab-11eb-8f0d-a2570010e8b9.png) 
-![descarga](https://user-images.githubusercontent.com/61942126/104848680-bf799400-58ab-11eb-9f62-b06f51609bb5.jpg)
+
+![logo](https://user-images.githubusercontent.com/61942126/105133837-0ab1c380-5ab3-11eb-9a53-c35931a3dd22.png)
