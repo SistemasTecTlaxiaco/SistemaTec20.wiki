@@ -45,4 +45,5 @@ Es una medida, que permite medir la complejidad del código. Es inversamente pro
 Por complejidad ciclomatica, entendemos el valor obtenido tras el recuento del número de caminos lógicos individuales que un programa debe evaluar hasta obtener un resultado o, dicho de otro modo, es el cálculo metódico de la complejidad lógica de un programa. Este sistema, con una gran aceptación entre la comunidad, tiene la característica de que fue diseñado para aplicarse con independencia de los lenguajes de programación aplicados. Esto, significa que es aplicable a cualquier otro entorno.
  
  4. Ciclo de vida del sistema con Gantt
+
 En la descripción del ciclo de vida con Gantt, se desglosan todas las actividades que se han planeado para la realización del proyecto, ya sea que estas se encuentren en realizadas o aun no, de esta forma el trabajo se realiza de una forma más eficiente ya que todo se encuentra bien organizado.
