@@ -1,3 +1,49 @@
+OBJETIVO
+Realizar un Plan de pruebas para nuestro software y comprender la relación que existe entre cada uno de los elementos que lo conforman.
+
+DESARROLLO
+Haciendo uso del estándar MOPROSOFT, se definen las actividades a seguir para obtener el plan de pruebas necesario para validar nuestro sistema.
+
+Realización de la fase de inicio:
+Revisar con los miembros del equipo de trabajo el plan de desarrollo actual para lograr un entendimiento común y obtener su compromiso con el proyecto.
+1.2 Elaborar el reporte de actividades registrado de las actividades realizadas, fecha de inicio y fin, responsables por actividad y mediciones requeridas.
+
+Realización de la fase de requerimientos.
+2.1 Distribuir tareas a los miembros del equipo de trabajo según el rol, de acuerdo con el plan de desarrollo actual.
+2.2 Documentar o modificar la especificación de requerimientos
+- Identificar y consultar fuentes de información para obtener nuevos
+requerimientos
+- Analizar los requerimientos identificados para delimitar y su factibilidad,
+considerando las restricciones del ambiente de los negocios del cliente o del
+proyecto
+- Elaborar o modificar el prototipo de la interfaz con el usuario.
+- Generar o actualizar la especificación de los requerimientos 
+- Validar la especificación de requerimientos.
+
+Realización de la fase de análisis y diseño.
+3.1 Distribuir tareas a los miembros del equipo de trabajo según su rol.
+3.2 Documentar o modificar el análisis y diseño
+- Analizar la especificación de requerimientos para generar la descripción de
+la estructura interna del sistema y su descomposición en subsistema y estos a su
+vez en componentes, definiéndolas interfaces entre ellos.
+- Describir el detalle de la apariencia y el comportamiento de la interfaz con la
+base de la especificación de requerimientos de forma que se pueda prever los
+recursos para la implementación.
+- Generar o actualizar el análisis y diseño.
+3.3 validar el análisis y diseño
+Realización de la fase de construcción.
+4.1 distribuir tareas a los miembros del equipo de trabajo según el rol, de acuerdo
+al plan de desarrollo actual.
+4.2 construir o modificar componentes de software.
+- Implementar o modificar componentes con la base a la parte detallada del
+análisis y diseño.
+- Definir y aplicar pruebas unitarias para verificar que el funcionamiento de
+cada componente.
+Realización de la fase de integración y pruebas.
+5.1 realizar integración y pruebas
+- Integrar los componentes en subsistemas o en el sistema del software y aplicar pruebas. 
+
+
 # 1.- Primero accedemos a la página de TestRail, le damos click en prueba TestRail.
 
 ![1](https://user-images.githubusercontent.com/61942126/104852624-b0054580-58c1-11eb-9e6c-968761c9ea12.png)
