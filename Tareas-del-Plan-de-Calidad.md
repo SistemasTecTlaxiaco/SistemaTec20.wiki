@@ -24,5 +24,5 @@
 
 ![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
 
-![image](https://user-images.githubusercontent.com/61942126/105088891-07dab280-5a62-11eb-8d64-c2de9f1c0df1.png)
+![imagen isuus](https://user-images.githubusercontent.com/61942126/105085175-02c73480-5a5d-11eb-8b2f-e55fe1620b6d.png)
   
