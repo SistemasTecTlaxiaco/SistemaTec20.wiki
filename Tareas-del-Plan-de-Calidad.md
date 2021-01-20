@@ -22,7 +22,8 @@
 
 # Historias de Usuario
 
+![imagen isuus](https://user-images.githubusercontent.com/61942126/105085175-02c73480-5a5d-11eb-8b2f-e55fe1620b6d.png)
+
 ![image](https://user-images.githubusercontent.com/61942126/105085538-82550380-5a5d-11eb-80c2-6ae445eade40.png)
 
-![imagen isuus](https://user-images.githubusercontent.com/61942126/105085175-02c73480-5a5d-11eb-8b2f-e55fe1620b6d.png)
   
