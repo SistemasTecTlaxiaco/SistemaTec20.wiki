@@ -35,15 +35,15 @@
 ![9](https://user-images.githubusercontent.com/61942126/104852683-02defd00-58c2-11eb-902d-c0ba85900ae0.png)
 
 
-# 10.- asignamos el nombre de la prueba de la ejecución para realizar cada una de ellas
+# 10.- asignamos el nombre de la prueba de la ejecución para realizar cada una de ellas.
 
 ![10](https://user-images.githubusercontent.com/61942126/104852686-0a9ea180-58c2-11eb-8df2-8299d98d08fb.png)
 
-# 11.- Realizamos la prueba con registro de usuario
+# 11.- Realizamos la prueba con registro de usuario.
 
 ![11](https://user-images.githubusercontent.com/61942126/104852691-0d999200-58c2-11eb-8c14-335ef1eee557.png)
 
-# 12.- Visualizamos los defectos y podemos ver que no tenemos ningún defecto y continuamos con el siguiente
+# 12.- Visualizamos los defectos y podemos ver que no tenemos ningún defecto y continuamos con el siguiente.
 
 ![12](https://user-images.githubusercontent.com/61942126/104852698-125e4600-58c2-11eb-937c-58359981cc84.png)
 
@@ -51,7 +51,7 @@
 
 ![13](https://user-images.githubusercontent.com/61942126/104852702-15f1cd00-58c2-11eb-95b7-f189d4e4e1ef.png)
 
-# 14.- Solucionamos error de conexión con la BD
+# 14.- Solucionamos error de conexión con la BD.
 
 ![14](https://user-images.githubusercontent.com/61942126/104852708-1b4f1780-58c2-11eb-8c1e-e4ecd5dd7605.png)
 
@@ -76,11 +76,11 @@
 
 ![20](https://user-images.githubusercontent.com/61942126/104852740-4df91000-58c2-11eb-85ba-24dab4b3a36d.png)
 
-# 21.- Continuamos con las pruebas y nos apareció un error en el RF creación de materia
+# 21.- Continuamos con las pruebas y nos apareció un error en el RF creación de materia.
 
 ![21](https://user-images.githubusercontent.com/61942126/104852745-505b6a00-58c2-11eb-9773-cbe3d54217a8.png)
 
-# 22.- Aquí podemos notar que al crear una materia no se nos crea dentro del sistema
+# 22.- Aquí podemos notar que al crear una materia no se nos crea dentro del sistema.
 
 ![22](https://user-images.githubusercontent.com/61942126/104852755-59e4d200-58c2-11eb-9ac3-13d961c340c7.png)
 
@@ -96,7 +96,7 @@
 
 ![25](https://user-images.githubusercontent.com/61942126/104852770-6ff29280-58c2-11eb-8c6e-df2820569fc8.png)
 
-# 26.-Damos clic en informe para visualizar los datos obtenidos
+# 26.-Damos clic en informe para visualizar los datos obtenidos.
 
 ![26](https://user-images.githubusercontent.com/61942126/104852775-741eb000-58c2-11eb-8d8a-2fad5e377383.png)
 
