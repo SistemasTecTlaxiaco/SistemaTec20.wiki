@@ -28,10 +28,12 @@ Realización de la fase de análisis y diseño.
 
 Realización de la fase de construcción.
 4.1	distribuir tareas a los miembros del equipo de trabajo según el rol, de acuerdo al plan de desarrollo actual.
+
 4.2	construir o modificar componentes de software.
 -	Implementar o modificar componentes con la base a la parte detallada del análisis y diseño.
 -	Definir y aplicar pruebas unitarias para verificar que el funcionamiento de cada componente.
 Realización de la fase de integración y pruebas.
+
 5.1 realizar integración y pruebas
 -	Integrar los componentes en subsistemas o en el sistema del software y aplicar pruebas.
 
