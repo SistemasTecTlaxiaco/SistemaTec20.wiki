@@ -42,7 +42,6 @@ ___
 ## [Sprint 2](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-2)
 ## [Sprint 3](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-3)
 ## [Sprint 4](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-4)
-## [Sprint 4](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-4)
 ## [Conclusión](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Conclusi%C3%B3n)
 ## [Anexos Cierre (Acta de Acuerdo de las reuniones)](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Anexos-Cierre-(Acta-de-acuerdo-de-la-reuniones))
 ## [Acronimos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Acr%C3%B3nimos)
