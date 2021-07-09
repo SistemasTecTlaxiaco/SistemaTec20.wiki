@@ -44,7 +44,6 @@ ___
 ## [Sprint 4](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Sprint-4)
 ## [Realidad aumentada](https://github.com/SistemasTecTlaxiaco/SistemaTec20/wiki/Realidad-aumentada)
 ## [Sprint 5](https://github.com/SistemasTecTlaxiaco/SistemaTec20/wiki/Sprint-5)
-## [Sprint 6]()
 ## [Conclusión](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Conclusi%C3%B3n)
 ## [Anexos Cierre (Acta de Acuerdo de las reuniones)](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Anexos-Cierre-(Acta-de-acuerdo-de-la-reuniones))
 ## [Acronimos](https://github.com/IsraelMerlyn/SistemaTec20/wiki/Acr%C3%B3nimos)
